@@ -1,0 +1,37 @@
+{
+  "name": "pi-devboxer",
+  "version": "0.1.0",
+  "description": "pi extension that exposes DevBoxer CLI commands as tools the LLM can call",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "devboxer",
+    "ai",
+    "coding-agent"
+  ],
+  "license": "MIT",
+  "author": "leonj1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leonj1/pi-devboxer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/leonj1/pi-devboxer/issues"
+  },
+  "homepage": "https://github.com/leonj1/pi-devboxer#readme",
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/devboxer.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-ai": "*",
+    "@mariozechner/pi-coding-agent": "*",
+    "typebox": "*"
+  }
+}
